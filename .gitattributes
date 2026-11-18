@@ -1,0 +1,5 @@
+# Frozen research data and results: store exact bytes, never convert line endings,
+# so the SHA-256 fingerprints in data/manifests/sampling_report.json stay valid.
+data/processed/** -text
+data/manifests/** -text
+results/** -text
