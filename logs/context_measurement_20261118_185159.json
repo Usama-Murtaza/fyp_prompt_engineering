@@ -1,0 +1,158 @@
+{
+  "created_at_utc": "2026-11-18T18:50:23+00:00",
+  "purpose": "capacity measurement only; no answers kept or scored",
+  "num_ctx": 4096,
+  "max_new_tokens": 512,
+  "models": {
+    "small": {
+      "tag": "llama3.2:3b-instruct-q4_K_M",
+      "longest_prompts": [
+        {
+          "item_id": "mmlu-test-03367",
+          "strategy": "few_shot",
+          "chars": 9275,
+          "prompt_tokens": 1906,
+          "fits_with_answer": true,
+          "status": "ok"
+        },
+        {
+          "item_id": "mmlu-test-03337",
+          "strategy": "few_shot",
+          "chars": 8695,
+          "prompt_tokens": 1791,
+          "fits_with_answer": true,
+          "status": "ok"
+        },
+        {
+          "item_id": "mmlu-test-05691",
+          "strategy": "few_shot",
+          "chars": 7418,
+          "prompt_tokens": 1553,
+          "fits_with_answer": true,
+          "status": "ok"
+        },
+        {
+          "item_id": "mmlu-test-05787",
+          "strategy": "few_shot",
+          "chars": 7269,
+          "prompt_tokens": 1526,
+          "fits_with_answer": true,
+          "status": "ok"
+        },
+        {
+          "item_id": "mmlu-test-05800",
+          "strategy": "few_shot",
+          "chars": 6968,
+          "prompt_tokens": 1485,
+          "fits_with_answer": true,
+          "status": "ok"
+        }
+      ],
+      "memory": {
+        "size_gb": 2.56,
+        "vram_gb": 2.56,
+        "gpu_percent": 100.0,
+        "context_length": 4096
+      },
+      "speed_tokens_per_s": 40.67967011693226,
+      "speed_check": {
+        "ok": true,
+        "model_requested": "llama3.2:3b-instruct-q4_K_M",
+        "model_reported": "llama3.2:3b-instruct-q4_K_M",
+        "response_text": "To find the total amount Molly will pay, we need to calculate the cost of the chicken salad and the pasta salad separately, and then add them together.\n\nFirst, let's calculate the cost of the chicken salad:\n10 people x $6.50 per person = $65.00\n\nNext, let's calculate the cost of the pasta salad:\n6 people x $6 per person = $36.00\n\nNow, let's add the costs together:\n$65.00 + $36.00 = $101.00\n\nAnswer: 101",
+        "done_reason": "stop",
+        "prompt_tokens": 126,
+        "generated_tokens": 112,
+        "total_duration_s": 2.9999206,
+        "load_duration_s": 0.0051907,
+        "prompt_eval_duration_s": 0.165653,
+        "eval_duration_s": 2.753218,
+        "wall_clock_s": 3.001978199928999,
+        "attempts": 1,
+        "error_status": "ok",
+        "timestamp_utc": "2026-11-18T18:50:48+00:00",
+        "options_sent": {
+          "temperature": 0.0,
+          "seed": 101,
+          "num_ctx": 4096,
+          "num_predict": 512
+        }
+      }
+    },
+    "large": {
+      "tag": "llama3.1:8b-instruct-q4_K_M",
+      "longest_prompts": [
+        {
+          "item_id": "mmlu-test-03367",
+          "strategy": "few_shot",
+          "chars": 9275,
+          "prompt_tokens": 1906,
+          "fits_with_answer": true,
+          "status": "ok"
+        },
+        {
+          "item_id": "mmlu-test-03337",
+          "strategy": "few_shot",
+          "chars": 8695,
+          "prompt_tokens": 1791,
+          "fits_with_answer": true,
+          "status": "ok"
+        },
+        {
+          "item_id": "mmlu-test-05691",
+          "strategy": "few_shot",
+          "chars": 7418,
+          "prompt_tokens": 1553,
+          "fits_with_answer": true,
+          "status": "ok"
+        },
+        {
+          "item_id": "mmlu-test-05787",
+          "strategy": "few_shot",
+          "chars": 7269,
+          "prompt_tokens": 1526,
+          "fits_with_answer": true,
+          "status": "ok"
+        },
+        {
+          "item_id": "mmlu-test-05800",
+          "strategy": "few_shot",
+          "chars": 6968,
+          "prompt_tokens": 1485,
+          "fits_with_answer": true,
+          "status": "ok"
+        }
+      ],
+      "memory": {
+        "size_gb": 5.63,
+        "vram_gb": 4.24,
+        "gpu_percent": 75.3,
+        "context_length": 4096
+      },
+      "speed_tokens_per_s": 9.294414521593248,
+      "speed_check": {
+        "ok": true,
+        "model_requested": "llama3.1:8b-instruct-q4_K_M",
+        "model_reported": "llama3.1:8b-instruct-q4_K_M",
+        "response_text": "To find the total amount Molly will pay for the catering, we need to calculate the cost of the chicken salad and the pasta salad separately, and then add them together.\n\nFirst, let's calculate the cost of the chicken salad:\n10 people want the chicken salad, and it costs $6.50 per person. So, the total cost of the chicken salad is:\n10 x $6.50 = $65.00\n\nNext, let's calculate the cost of the pasta salad:\n6 people want the pasta salad, and it costs $6 per person. So, the total cost of the pasta salad is:\n6 x $6 = $36.00\n\nNow, let's add the cost of the chicken salad and the pasta salad together to find the total amount Molly will pay for the catering:\n$65.00 + $36.00 = $101.00\n\nAnswer: 101",
+        "done_reason": "stop",
+        "prompt_tokens": 126,
+        "generated_tokens": 182,
+        "total_duration_s": 20.2466614,
+        "load_duration_s": 0.0050123,
+        "prompt_eval_duration_s": 0.552896,
+        "eval_duration_s": 19.581653,
+        "wall_clock_s": 20.24819519929588,
+        "attempts": 1,
+        "error_status": "ok",
+        "timestamp_utc": "2026-11-18T18:51:35+00:00",
+        "options_sent": {
+          "temperature": 0.0,
+          "seed": 101,
+          "num_ctx": 4096,
+          "num_predict": 512
+        }
+      }
+    }
+  }
+}

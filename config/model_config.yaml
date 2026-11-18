@@ -1,0 +1,29 @@
+# Model and generation settings. Change settings here, not inside the code.
+
+ollama_url: http://localhost:11434
+
+models:
+  small:
+    tag: llama3.2:3b-instruct-q4_K_M
+    digest_prefix: a80c4f17acd5
+    approx_params_billion: 3
+  large:
+    tag: llama3.1:8b-instruct-q4_K_M
+    digest_prefix: 46e0c10c039e
+    approx_params_billion: 8
+
+temperatures: [0.0, 0.8]
+
+generation:
+  num_ctx: 4096                 # decision 13: same context window for every query
+  num_predict:                  # proposal Table 2.5: 256, raised to 512 for chain-of-thought
+    zero_shot: 256
+    few_shot: 256
+    chain_of_thought: 512
+  # top_p is deliberately NOT set: held at the runtime default (proposal Table 2.5)
+
+request:
+  timeout_seconds: 600          # one query may take minutes on the 8B model
+  max_retries: 3                # retries after the first attempt, for timeouts and server errors
+  backoff_seconds: [5, 15, 45]  # wait before retry 1, 2, 3
+  keep_alive: 30m               # keep the model loaded between queries in a batch
