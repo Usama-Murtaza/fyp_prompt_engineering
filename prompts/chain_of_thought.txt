@@ -1,0 +1,5 @@
+{task}
+
+{question}
+
+Think step by step, then give the final answer on the last line, in the format "Answer: {answer_spec}".

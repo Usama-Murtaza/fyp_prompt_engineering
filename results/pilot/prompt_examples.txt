@@ -1,0 +1,212 @@
+==============================================================================
+BENCHMARK: mmlu | STRATEGY: zero_shot | ITEM: mmlu-test-04027 | REPLICATION SEED: 101
+GOLD (not shown to model): D | exemplars: -
+characters in raw prompt: 828
+------------------------------------------------------------------------------
+[SYSTEM]
+You are a careful assistant answering exam questions.
+[USER]
+Answer the following multiple-choice question. Choose exactly one of the options A, B, C or D.
+
+Question: Suppose that households increase the demand for U.S. Treasury bonds as financial assets. Which of the following accurately describes changes in the money market the interest rate and the value of the dollar in foreign currency markets? MONEY MARKET INTEREST RATE DOLLAR
+A. Decreased demand Falling Appreciates
+B. Increased supply Rising Appreciates
+C. Increased demand Rising Appreciates
+D. Decreased demand Falling Depreciates
+
+Respond with only the final answer, on a single line, in the format "Answer: <letter>".
+
+==============================================================================
+BENCHMARK: mmlu | STRATEGY: few_shot | ITEM: mmlu-test-04027 | REPLICATION SEED: 101
+GOLD (not shown to model): D | exemplars: ['mmlu-dev-00124', 'mmlu-dev-00122', 'mmlu-dev-00121']
+characters in raw prompt: 1614
+------------------------------------------------------------------------------
+[SYSTEM]
+You are a careful assistant answering exam questions.
+[USER]
+Answer the following multiple-choice question. Choose exactly one of the options A, B, C or D.
+
+Here are three examples with their answers:
+
+Question: Which of the following policies best describes supply-side fiscal policy?
+A. Increased government spending
+B. Lower taxes on research and development of new technology
+C. An increase in the money supply
+D. Higher taxes on household income
+Answer: B
+
+Question: A federal deficit occurs when
+A. exports exceed imports.
+B. federal spending exceeds federal tax revenues.
+C. imports exceed exports.
+D. federal tax collections exceed spending.
+Answer: B
+
+Question: The short-run Phillips curve indicates a
+A. direct relation between unemployment and inflation
+B. inverse relation between unemployment and inflation
+C. inverse relation between price and quantity demanded
+D. direct relation between price and quantity demanded
+Answer: B
+
+Question: Suppose that households increase the demand for U.S. Treasury bonds as financial assets. Which of the following accurately describes changes in the money market the interest rate and the value of the dollar in foreign currency markets? MONEY MARKET INTEREST RATE DOLLAR
+A. Decreased demand Falling Appreciates
+B. Increased supply Rising Appreciates
+C. Increased demand Rising Appreciates
+D. Decreased demand Falling Depreciates
+
+Respond with only the final answer, on a single line, in the format "Answer: <letter>".
+
+==============================================================================
+BENCHMARK: mmlu | STRATEGY: chain_of_thought | ITEM: mmlu-test-04027 | REPLICATION SEED: 101
+GOLD (not shown to model): D | exemplars: -
+characters in raw prompt: 839
+------------------------------------------------------------------------------
+[SYSTEM]
+You are a careful assistant answering exam questions.
+[USER]
+Answer the following multiple-choice question. Choose exactly one of the options A, B, C or D.
+
+Question: Suppose that households increase the demand for U.S. Treasury bonds as financial assets. Which of the following accurately describes changes in the money market the interest rate and the value of the dollar in foreign currency markets? MONEY MARKET INTEREST RATE DOLLAR
+A. Decreased demand Falling Appreciates
+B. Increased supply Rising Appreciates
+C. Increased demand Rising Appreciates
+D. Decreased demand Falling Depreciates
+
+Think step by step, then give the final answer on the last line, in the format "Answer: <letter>".
+
+==============================================================================
+BENCHMARK: gsm8k | STRATEGY: zero_shot | ITEM: gsm8k-test-1041 | REPLICATION SEED: 101
+GOLD (not shown to model): 101 | exemplars: -
+characters in raw prompt: 641
+------------------------------------------------------------------------------
+[SYSTEM]
+You are a careful assistant answering exam questions.
+[USER]
+Solve the following math word problem. The answer is a single number; write it without units.
+
+Question: Molly is catering a birthday party for her sister and invited 16 people. 10 people want the chicken salad which is $6.50 per person and 6 people want the pasta salad at $6 per person. What is the total amount Molly will pay for the catering?
+
+Respond with only the final answer, on a single line, in the format "Answer: <number>".
+
+==============================================================================
+BENCHMARK: gsm8k | STRATEGY: few_shot | ITEM: gsm8k-test-1041 | REPLICATION SEED: 101
+GOLD (not shown to model): 101 | exemplars: ['gsm8k-train-2540', 'gsm8k-train-1424', 'gsm8k-train-3785']
+characters in raw prompt: 1513
+------------------------------------------------------------------------------
+[SYSTEM]
+You are a careful assistant answering exam questions.
+[USER]
+Solve the following math word problem. The answer is a single number; write it without units.
+
+Here are three examples with their answers:
+
+Question: Three years ago, Rosie purchased an art piece for $4000. The same art piece will be three times as much in another three years. How much money will the art piece have increased by?
+Answer: 8000
+
+Question: Christian and Sue wanted to get a $50.00 bottle of perfume for their mom for her birthday. Christian had $5.00 saved up and Sue had $7.00. Christian then mowed 4 of his neighbors' yards, charging $5.00 each, while Sue walked 6 dogs for her neighbors, charging $2.00 per dog. How much more money will Christian and Sue need to make in order to buy the bottle of perfume for their mom?
+Answer: 6
+
+Question: Kat gets a 95% on her first math test and an 80% on her second math test. If she wants an average grade of at least 90% in her math class, what does she need to get on her third final math test?
+Answer: 95
+
+Question: Molly is catering a birthday party for her sister and invited 16 people. 10 people want the chicken salad which is $6.50 per person and 6 people want the pasta salad at $6 per person. What is the total amount Molly will pay for the catering?
+
+Respond with only the final answer, on a single line, in the format "Answer: <number>".
+
+==============================================================================
+BENCHMARK: gsm8k | STRATEGY: chain_of_thought | ITEM: gsm8k-test-1041 | REPLICATION SEED: 101
+GOLD (not shown to model): 101 | exemplars: -
+characters in raw prompt: 652
+------------------------------------------------------------------------------
+[SYSTEM]
+You are a careful assistant answering exam questions.
+[USER]
+Solve the following math word problem. The answer is a single number; write it without units.
+
+Question: Molly is catering a birthday party for her sister and invited 16 people. 10 people want the chicken salad which is $6.50 per person and 6 people want the pasta salad at $6 per person. What is the total amount Molly will pay for the catering?
+
+Think step by step, then give the final answer on the last line, in the format "Answer: <number>".
+
+==============================================================================
+BENCHMARK: commonsenseqa | STRATEGY: zero_shot | ITEM: csqa-6a253e076cd2af00e17d9950d70daf47 | REPLICATION SEED: 101
+GOLD (not shown to model): D | exemplars: -
+characters in raw prompt: 540
+------------------------------------------------------------------------------
+[SYSTEM]
+You are a careful assistant answering exam questions.
+[USER]
+Answer the following multiple-choice question. Choose exactly one of the options A, B, C, D or E.
+
+Question: Setting up framing, truss and beam are some of the first steps in what?
+A. warehouse
+B. bridge
+C. driving
+D. new construction
+E. ceiling
+
+Respond with only the final answer, on a single line, in the format "Answer: <letter>".
+
+==============================================================================
+BENCHMARK: commonsenseqa | STRATEGY: few_shot | ITEM: csqa-6a253e076cd2af00e17d9950d70daf47 | REPLICATION SEED: 101
+GOLD (not shown to model): D | exemplars: ['csqa-59a266f8f53e5d0aee4ed7c8804533f2', 'csqa-6d46032e77fb1690c252ea8e44c3fea3', 'csqa-430df6756f3ae0e9d4b73e3f42ed0533']
+characters in raw prompt: 1084
+------------------------------------------------------------------------------
+[SYSTEM]
+You are a careful assistant answering exam questions.
+[USER]
+Answer the following multiple-choice question. Choose exactly one of the options A, B, C, D or E.
+
+Here are three examples with their answers:
+
+Question: Where can you find people trying to alleviate suffering?
+A. kitchen
+B. hospital
+C. apartment
+D. water cooler
+E. hockey game
+Answer: B
+
+Question: If I can feel material, then where am I generally speaking?
+A. attic
+B. science lab
+C. fabric store
+D. physical world
+E. anything
+Answer: D
+
+Question: Bobby had a toothache so he went to the closet dentist office, which was in a strange place. Where might it be?
+A. office building
+B. patient
+C. town
+D. medical center
+E. candy shop
+Answer: A
+
+Question: Setting up framing, truss and beam are some of the first steps in what?
+A. warehouse
+B. bridge
+C. driving
+D. new construction
+E. ceiling
+
+Respond with only the final answer, on a single line, in the format "Answer: <letter>".
+
+==============================================================================
+BENCHMARK: commonsenseqa | STRATEGY: chain_of_thought | ITEM: csqa-6a253e076cd2af00e17d9950d70daf47 | REPLICATION SEED: 101
+GOLD (not shown to model): D | exemplars: -
+characters in raw prompt: 551
+------------------------------------------------------------------------------
+[SYSTEM]
+You are a careful assistant answering exam questions.
+[USER]
+Answer the following multiple-choice question. Choose exactly one of the options A, B, C, D or E.
+
+Question: Setting up framing, truss and beam are some of the first steps in what?
+A. warehouse
+B. bridge
+C. driving
+D. new construction
+E. ceiling
+
+Think step by step, then give the final answer on the last line, in the format "Answer: <letter>".

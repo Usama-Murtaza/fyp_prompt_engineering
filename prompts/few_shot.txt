@@ -1,0 +1,7 @@
+{task}
+
+{examples}
+
+{question}
+
+Respond with only the final answer, on a single line, in the format "Answer: {answer_spec}".
