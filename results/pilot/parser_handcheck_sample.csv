@@ -1,0 +1,179 @@
+observation_id,full_response,parser_extracted,gold,scored_correct,claude_check,your_check
+gsm8k|gsm8k-test-0946|rep1|zero_shot|t0.8|large,Answer: 280,280,450,0,extraction matches rule,
+mmlu|mmlu-test-04480|rep1|zero_shot|t0.0|large,Answer: B.,B,B,1,extraction matches rule,
+commonsenseqa|csqa-6a253e076cd2af00e17d9950d70daf47|rep1|zero_shot|t0.8|small,Answer: D.,D,D,1,extraction matches rule,
+gsm8k|gsm8k-test-0187|rep1|zero_shot|t0.8|small,Answer: 106,106,106,1,extraction matches rule,
+commonsenseqa|csqa-3ed6391c539e6daa5b5fdb1b6d5d8ace|rep1|zero_shot|t0.0|large,Answer: D.,D,C,0,extraction matches rule,
+commonsenseqa|csqa-435a728f45d32faa4b3c4553c966fd6b|rep1|zero_shot|t0.0|large,Answer: B.,B,B,1,extraction matches rule,
+commonsenseqa|csqa-435a728f45d32faa4b3c4553c966fd6b|rep1|zero_shot|t0.8|large,Answer: B.,B,B,1,extraction matches rule,
+mmlu|mmlu-test-12915|rep1|zero_shot|t0.8|large,Answer: B.,B,D,0,extraction matches rule,
+mmlu|mmlu-test-12915|rep1|zero_shot|t0.0|large,Answer: B.,B,D,0,extraction matches rule,
+gsm8k|gsm8k-test-0914|rep1|zero_shot|t0.8|large,Answer: 3,3,3,1,extraction matches rule,
+commonsenseqa|csqa-3f6157968fcf50d257ec3d8c729b7443|rep1|few_shot|t0.0|large,Answer: E.,E,D,0,extraction matches rule,
+mmlu|mmlu-test-02285|rep1|few_shot|t0.0|small,Answer: D,D,C,0,extraction matches rule,
+commonsenseqa|csqa-3f6157968fcf50d257ec3d8c729b7443|rep1|few_shot|t0.0|small,"Answer: A
+
+Answer: B
+
+Answer: D
+
+Answer: E",E,D,0,extraction matches rule,
+gsm8k|gsm8k-test-0811|rep1|few_shot|t0.0|small,Answer: 105 / 5 = 21,105,60,0,extraction matches rule,
+mmlu|mmlu-test-02019|rep1|few_shot|t0.0|small,"I'll answer each question carefully.
+
+Answer: D
+
+Answer: D
+
+Answer: D
+
+Answer: A",A,A,1,extraction matches rule,
+mmlu|mmlu-test-01145|rep1|few_shot|t0.0|large,Answer: D,D,D,1,extraction matches rule,
+commonsenseqa|csqa-114d310d1198abffaf8b88dab5a55aa7|rep1|few_shot|t0.8|large,Answer: A.,A,A,1,extraction matches rule,
+commonsenseqa|csqa-faa0aa438b94c19be8ff52ee80d9e298|rep1|few_shot|t0.8|large,Answer: B.,B,B,1,extraction matches rule,
+mmlu|mmlu-test-06725|rep1|few_shot|t0.0|small,"I'll answer the questions carefully.
+
+Question 1: Answer: C
+
+Question 2: Answer: A
+
+Question 3: Answer: D
+
+Question 4: Answer: D",D,C,0,extraction matches rule,
+gsm8k|gsm8k-test-0803|rep1|few_shot|t0.0|small,Answer: 10,10,9,0,extraction matches rule,
+mmlu|mmlu-test-01145|rep1|chain_of_thought|t0.8|small,"To determine which of the options must be true, let's analyze each option step by step.
+
+A. If f is Lebesgue integrable, it means that the integral of f over the entire real line R exists. However, this does not necessarily imply that f is differentiable everywhere. A function can be Lebesgue integrable but still nondifferentiable at some points. Therefore, option A is not necessarily true.
+
+B. The Lebesgue integrability of a function does not preclude the existence of an uncountable subset E of R where f is nondifferentiable at every x ∈ E. This is because Lebesgue integrability only concerns the existence of the integral, not the differentiability of the function at specific points. Hence, option B is not necessarily true.
+
+C. If a function f is Lebesgue integrable, it is also Riemann integrable. This is because Lebesgue integration is a generalization of Riemann integration, and Lebesgue integrable functions are a subset of Riemann integrable functions. Therefore, option C must be true.
+
+D. Since we have established that option C is true, option D (""None of the above"") is incorrect.
+
+Answer: C",C,D,0,extraction matches rule,
+gsm8k|gsm8k-test-0803|rep1|chain_of_thought|t0.0|small,"To solve this problem, let's break it down step by step.
+
+First, Kris plays for half an hour every day for 2 weeks. There are 7 days in a week, so 2 weeks is 14 days. Half an hour is 0.5 hours, so Kris plays 0.5 hours/day * 14 days = 7 hours in 2 weeks.
+
+Next, Kris plays for 2 hours every day for a week. There are 7 days in a week, so Kris plays 2 hours/day * 7 days = 14 hours in a week.
+
+Now, let's add up the hours Kris has already played: 7 hours + 14 hours = 21 hours.
+
+The achievement requires a total of 30 hours. To find out how many hours Kris still needs to play, we subtract the hours she has already played from the total: 30 hours - 21 hours = 9 hours.
+
+Answer: 9",9,9,1,extraction matches rule,
+mmlu|mmlu-test-02285|rep1|chain_of_thought|t0.0|small,"To find the total number of apple pies that the bakers can make, we need to calculate the total number of apples available and then divide it by the number of apples used per pie.
+
+First, let's calculate the total number of apples available:
+15 boxes * 18 apples per box = 270 apples
+
+Next, let's calculate the total number of pies that can be made:
+270 apples / 7 apples per pie = 38.57 pies
+
+Since we can't make a fraction of a pie, we'll round down to the nearest whole number. However, in this case, the answer choices are whole numbers, so we can round to the nearest whole number without worrying about losing any pies.
+
+Therefore, the total number of apple pies that the bakers can make is 38.
+
+Answer: C",C,C,1,extraction matches rule,
+commonsenseqa|csqa-230cc491829307e8edb5423c8d09f945|rep1|chain_of_thought|t0.0|small,"To answer this question, let's consider the context and the options provided.
+
+The question asks what everyone should do who doesn't want to fight anymore. This implies a desire for peace or an end to conflict.
+
+Option A, ""wear shoes,"" is unrelated to the desire for peace or an end to fighting. It's a practical action for daily life but doesn't address the question's context.
+
+Option B, ""hope for peace,"" directly aligns with the desire for an end to conflict. It's a positive and proactive approach to achieving peace.
+
+Option C, ""explicate,"" means to explain or interpret something. While this could be a part of a process leading to peace, it's not a direct action that everyone who doesn't want to fight anymore should take.
+
+Option D, ""pay tribute to king,"" implies showing respect or loyalty to a ruler, which doesn't necessarily address the desire for peace or an end to conflict.
+
+Option E, ""do well,"" is a vague and positive statement but doesn't specifically address the desire for peace or an end to fighting.
+
+Considering the options, the most appropriate and direct action for someone who doesn't want to fight anymore is to hope for peace.
+
+Answer: B",B,B,1,extraction matches rule,
+mmlu|mmlu-test-04027|rep1|chain_of_thought|t0.8|large,"To determine the correct answer, let's break down the situation step by step.
+
+1. Households increase the demand for U.S. Treasury bonds as financial assets. This means that households are seeking to purchase more U.S. Treasury bonds, which are a type of financial asset.
+
+2. When households demand more U.S. Treasury bonds, they are, in effect, demanding more money (since they are purchasing financial assets that are denominated in dollars, and the value of the bonds is based on the value of the dollars used to buy them). This increase in demand for U.S. Treasury bonds is a form of money demand, as households are seeking to hold more dollars as a financial asset.
+
+3. In the money market, when the demand for money increases, the interest rate must rise to balance the market. This is because higher interest rates make holding money more attractive, which helps to balance out the increased demand for money.
+
+4. Now, let's consider the exchange rate. When the U.S. interest rate increases, it becomes more attractive for foreign investors to invest in U.S. assets, such as U.S. Treasury bonds. This is because the higher interest rate in the U.S. offers a higher return on investment compared to other countries. As a result, the demand for U.S. dollars increases, which drives up the value of the dollar in foreign currency markets.
+
+So, putting it all together, we have:
+
+- Increased money demand in the money market leads to a rising interest rate.
+- The increased demand for U.S. assets (U.S. Treasury bonds) drives up the value of the dollar in foreign currency markets.
+
+The correct answer is:
+
+Answer: C.",C,D,0,extraction matches rule,
+gsm8k|gsm8k-test-0187|rep1|chain_of_thought|t0.0|small,"To find the total amount Mandy owes, we need to calculate the interest for each month and add it to the original amount.
+
+Original amount: $100
+Monthly interest: 2% = 0.02
+Interest for 1 month: $100 x 0.02 = $2
+Interest for 3 months: $2 x 3 = $6
+
+Total amount owed: $100 + $6 = $106
+
+Answer: 106",106,106,1,extraction matches rule,
+mmlu|mmlu-test-01200|rep1|chain_of_thought|t0.8|small,"To find the rate of acceleration, we can use the equation of motion:
+
+v² = u² + 2as
+
+where:
+v = final velocity (130 km/h = 36.11 m/s)
+u = initial velocity (0 m/s, since the car starts from rest)
+a = acceleration (which we're trying to find)
+s = distance traveled (50 m)
+
+Rearranging the equation to solve for a, we get:
+
+a = (v² - u²) / 2s
+
+Substituting the values, we get:
+
+a = (36.11² - 0²) / (2 x 50)
+a = (1300.41) / 100
+a = 13.00 m/s²
+
+Answer: B",B,B,1,extraction matches rule,
+gsm8k|gsm8k-test-1041|rep1|chain_of_thought|t0.8|small,"To solve the problem, I will calculate the cost of the chicken salad and the pasta salad separately and then add them together.
+
+First, I will calculate the cost of the chicken salad:
+10 people x $6.50 per person = $65.00
+
+Next, I will calculate the cost of the pasta salad:
+6 people x $6 per person = $36.00
+
+Now, I will add the costs of both salads together to find the total amount Molly will pay:
+$65.00 + $36.00 = $101.00
+
+Answer: 101",101,101,1,extraction matches rule,
+commonsenseqa|csqa-a2977fd575faba162d04a490dabd1b9b|rep1|chain_of_thought|t0.0|large,"To answer this question, let's break it down step by step:
+
+1. The question asks what someone stops doing when being dead.
+2. Being dead means the absence of life.
+3. When someone is dead, they are no longer alive.
+4. The options given are actions or states that can be associated with being alive or dead.
+5. The correct answer should be an action or state that is directly related to the absence of life.
+
+Considering these steps, the correct answer is related to the state of being alive, as being dead is the absence of life.
+
+Answer: E",E,A,0,extraction matches rule,
+gsm8k|gsm8k-test-0036|rep1|chain_of_thought|t0.0|small,"To find out how much Terry spends on yogurt over 30 days, we need to calculate the total number of yogurts he eats in that time period and then multiply it by the cost per yogurt.
+
+Step 1: Calculate the total number of yogurts Terry eats in 30 days.
+Terry eats 2 yogurts a day, so in 30 days, he eats 2 x 30 = 60 yogurts.
+
+Step 2: Calculate the cost per yogurt.
+The sale is 4 yogurts for $5.00, so the cost per yogurt is $5.00 / 4 = $1.25.
+
+Step 3: Calculate the total amount Terry spends on yogurt over 30 days.
+Multiply the total number of yogurts by the cost per yogurt: 60 x $1.25 = $75.00.
+
+Answer: 75",75,75,1,extraction matches rule,
