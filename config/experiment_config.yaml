@@ -1,0 +1,34 @@
+# Experiment configuration. Change settings here, not inside the code.
+
+seeds:
+  sampling: 20261118              # used once, to draw the frozen evaluation sample
+  replications: [101, 202, 303]   # one per replication: option order, exemplar order, Ollama seed
+
+sample_size_per_benchmark: 200    # provisional; confirmed after the pilot (proposal 2.6.3)
+n_fewshot_examples: 3
+
+datasets:
+  mmlu:
+    hf_repo: cais/mmlu
+    hf_config: all
+    eval_split: test
+    exemplar_split: dev
+    splits_to_download: [test, dev]
+    label_column: answer
+    sampling: stratified_by_subject
+  gsm8k:
+    hf_repo: openai/gsm8k
+    hf_config: main
+    eval_split: test
+    exemplar_split: train
+    splits_to_download: [test, train]
+    label_column: answer
+    sampling: uniform
+  commonsenseqa:
+    hf_repo: tau/commonsense_qa
+    hf_config: null
+    eval_split: validation        # DEVIATION 1: the public test split has no answer labels
+    exemplar_split: train
+    splits_to_download: [validation, train, test]
+    label_column: answerKey
+    sampling: uniform

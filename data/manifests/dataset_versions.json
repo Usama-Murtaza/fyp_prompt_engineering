@@ -1,0 +1,102 @@
+{
+  "downloaded_at_utc": "2026-11-18T17:36:18+00:00",
+  "datasets": {
+    "mmlu": {
+      "hf_repo": "cais/mmlu",
+      "hf_config": "all",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "splits": {
+        "test": {
+          "rows": 14042,
+          "columns": [
+            "question",
+            "subject",
+            "choices",
+            "answer"
+          ],
+          "empty_labels": 0,
+          "file": "data/raw/mmlu/test.jsonl"
+        },
+        "dev": {
+          "rows": 285,
+          "columns": [
+            "question",
+            "subject",
+            "choices",
+            "answer"
+          ],
+          "empty_labels": 0,
+          "file": "data/raw/mmlu/dev.jsonl"
+        }
+      }
+    },
+    "gsm8k": {
+      "hf_repo": "openai/gsm8k",
+      "hf_config": "main",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "splits": {
+        "test": {
+          "rows": 1319,
+          "columns": [
+            "question",
+            "answer"
+          ],
+          "empty_labels": 0,
+          "file": "data/raw/gsm8k/test.jsonl"
+        },
+        "train": {
+          "rows": 7473,
+          "columns": [
+            "question",
+            "answer"
+          ],
+          "empty_labels": 0,
+          "file": "data/raw/gsm8k/train.jsonl"
+        }
+      }
+    },
+    "commonsenseqa": {
+      "hf_repo": "tau/commonsense_qa",
+      "hf_config": null,
+      "revision": "94630fe30dad47192a8546eb75f094926d47e155",
+      "splits": {
+        "validation": {
+          "rows": 1221,
+          "columns": [
+            "id",
+            "question",
+            "question_concept",
+            "choices",
+            "answerKey"
+          ],
+          "empty_labels": 0,
+          "file": "data/raw/commonsenseqa/validation.jsonl"
+        },
+        "train": {
+          "rows": 9741,
+          "columns": [
+            "id",
+            "question",
+            "question_concept",
+            "choices",
+            "answerKey"
+          ],
+          "empty_labels": 0,
+          "file": "data/raw/commonsenseqa/train.jsonl"
+        },
+        "test": {
+          "rows": 1140,
+          "columns": [
+            "id",
+            "question",
+            "question_concept",
+            "choices",
+            "answerKey"
+          ],
+          "empty_labels": 1140,
+          "file": "data/raw/commonsenseqa/test.jsonl"
+        }
+      }
+    }
+  }
+}
