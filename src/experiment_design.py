@@ -4,6 +4,8 @@
   - One BATCH = one treatment x one replication x one benchmark (all frozen items of that benchmark).
   - Batches are executed in a random order drawn from a fixed seed (decision 7: randomisation at
     batch level, because switching models costs a reload of 11-30 s).
+  - Main experiment (decision 16): replications are run as sequential blocks, each internally
+    randomised, so an interruption leaves complete replications (Montgomery's blocking of replicates).
   - The schedule is written to a CSV file BEFORE anything runs and is never silently overwritten.
 """
 import csv
@@ -28,8 +30,13 @@ def treatments(temperatures=(0.0, 0.8)) -> list:
     return out
 
 
-def build_schedule(benchmarks, replication_seeds: dict, model_cfg: dict, n_items: dict, seed_label: str) -> list:
-    """All batches, shuffled reproducibly. replication_seeds: {1: 101, 2: 202, 3: 303}."""
+def build_schedule(benchmarks, replication_seeds: dict, model_cfg: dict, n_items: dict, seed_label: str,
+                   block_by_replication: bool = False) -> list:
+    """All batches, shuffled reproducibly. replication_seeds: {1: 101, 2: 202, 3: 303}.
+
+    block_by_replication=True (decision 16): replication 1's batches run first (in random order),
+    then replication 2's, then replication 3's, so stopping early leaves complete replications.
+    """
     batches = []
     for bench in benchmarks:
         for rep, rep_seed in replication_seeds.items():
@@ -43,7 +50,15 @@ def build_schedule(benchmarks, replication_seeds: dict, model_cfg: dict, n_items
                     "n_items": n_items[bench],
                 })
     batches.sort(key=lambda b: b["batch_key"])          # starting order cannot affect the shuffle
-    random.Random(seed_label).shuffle(batches)
+    if block_by_replication:
+        ordered = []
+        for rep in sorted(replication_seeds):
+            block = [b for b in batches if b["replication"] == rep]
+            random.Random(f"{seed_label}-rep{rep}").shuffle(block)
+            ordered.extend(block)
+        batches = ordered
+    else:
+        random.Random(seed_label).shuffle(batches)
     for i, b in enumerate(batches, start=1):
         b["order"] = i
     return [{c: b[c] for c in SCHEDULE_COLUMNS} for b in batches]

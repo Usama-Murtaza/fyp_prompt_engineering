@@ -57,3 +57,12 @@ def test_previous_model_is_unloaded_when_model_changes(tmp_path):
     run_once(tmp_path, fake)
     switches = sum(1 for a, b in zip(fake.calls, fake.calls[1:]) if a != b)
     assert len(fake.unloaded) == switches + 1                          # + final unload at the end
+
+
+def test_time_limit_stops_cleanly_between_batches(tmp_path):
+    schedule = build_schedule(("gsm8k",), {1: 101}, MODEL_CFG, {"gsm8k": 2}, "t")
+    logger = ResultLogger(tmp_path, "r")
+    runner = Runner(FakeOllama(), FakeOllama(), logger, load_templates(), {"gsm8k": NUM}, {"gsm8k": EX},
+                    "test", tmp_path / "b.jsonl", out=lambda *_: None)
+    stats = runner.run(schedule, max_seconds=-1)          # limit already passed: first batch still runs
+    assert stats["new"] == 2 and len(read(logger)) == 2  # ...then it stops before batch 2

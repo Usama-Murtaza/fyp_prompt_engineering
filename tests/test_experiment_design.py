@@ -45,3 +45,14 @@ def test_schedule_file_round_trip_and_never_overwritten(tmp_path):
     assert read_schedule(path) == s
     with pytest.raises(FileExistsError):
         write_schedule(path, s)
+
+
+def test_block_by_replication_runs_replications_in_sequence():
+    s = build_schedule(BENCH, REPS, MODEL_CFG, N, "main", block_by_replication=True)
+    assert [b["replication"] for b in s] == [1] * 36 + [2] * 36 + [3] * 36
+    assert len({b["batch_key"] for b in s}) == 108
+    again = build_schedule(BENCH, REPS, MODEL_CFG, N, "main", block_by_replication=True)
+    assert s == again
+    first_block = [b["batch_key"].split("|rep")[0] + str(b["treatment_id"]) for b in s[:36]]
+    second_block = [b["batch_key"].split("|rep")[0] + str(b["treatment_id"]) for b in s[36:72]]
+    assert first_block != second_block            # each block has its own random order

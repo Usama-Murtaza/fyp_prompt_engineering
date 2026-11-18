@@ -70,7 +70,9 @@ class Runner:
         self.templates, self.items, self.exemplars = templates, items, exemplars
         self.run_id, self.batch_log, self.out = run_id, Path(batch_log), out
 
-    def run(self, schedule: list) -> dict:
+    def run(self, schedule: list, max_seconds: float = None) -> dict:
+        """Run every unfinished query. If max_seconds is given, stop cleanly before the first
+        batch that would start after that much time (useful for overnight sessions)."""
         completed = self.logger.completed_ids()
         total = sum(b["n_items"] for b in schedule)
         done_before = sum(1 for b in schedule for it in self.items[b["benchmark"]]
@@ -84,6 +86,9 @@ class Runner:
             todo = [it for it in self.items[b["benchmark"]] if self._obs_id(b, it) not in completed]
             if not todo:
                 continue
+            if max_seconds is not None and new_done and time.monotonic() - start > max_seconds:
+                self.out(f"Time limit reached: stopped cleanly before batch {b['order']}. Run again to continue.")
+                break
             if prev_tag and prev_tag != tag:
                 self.admin.unload(prev_tag)
             prev_tag = tag
