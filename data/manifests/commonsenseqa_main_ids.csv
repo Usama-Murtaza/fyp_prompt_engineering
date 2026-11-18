@@ -1,0 +1,201 @@
+position,item_id,source_split,source_index,subject
+0,csqa-5e851c47682bdf79ec7c139ecf124c9a,validation,997,cat
+1,csqa-c4b1a57e7880b9cb367f9c67abf5605f,validation,472,kissing
+2,csqa-84ea43b967259814d939c62131f74df0,validation,820,seeing idea become reality
+3,csqa-ddd606743cf71679438a85280f64593a,validation,1028,folding chair
+4,csqa-db0cfd52ca6b2bbfcf26d1a898fd929b,validation,89,going to bed
+5,csqa-49e466b1782aa4837dae53ff891fcdee,validation,60,bar
+6,csqa-0197ade3bb26d163ab2e284c960c626f,validation,1146,snowflake
+7,csqa-f13efb91090dd28fd2b3c1f4dde680fd,validation,447,communicating
+8,csqa-e3949997bf9d02048cfa5d8dd0f287aa,validation,106,seafood restaurant
+9,csqa-eee9476bf29498b7d74b043afe316fc6,validation,1109,apple tree
+10,csqa-c908d7c4633c5e6add9463bdd47cb27e,validation,1069,driving to work
+11,csqa-ff1bf2ec835c9df8695ae0cfb5281646,validation,1064,dog
+12,csqa-25136807f7b2e78b115698daa1677b4a,validation,1013,cup
+13,csqa-edbb57ac2f476679ae547f75ec2bef3e,validation,479,fox
+14,csqa-3eb397b96b6c3a245c81ab30205943f1,validation,643,having fun
+15,csqa-def936fda9f6ccee01f57c0f804fabd0,validation,659,main artery
+16,csqa-7ed7379fc51fd35a47be022f6c56ce51,validation,127,kitten
+17,csqa-0542414710025f56b0c26e1bae5c4d06,validation,255,mineral
+18,csqa-e6586bba9fe96d38792e6e6d4f2703dc,validation,43,picture
+19,csqa-a85441d6a0e3f871d81a9f19b31360b7,validation,1110,nightclub
+20,csqa-fee5f4e9d8e37f0183e36eb9b8dbcbb9,validation,224,potato
+21,csqa-1510f5183095466e4fe41b82501a9dd0,validation,646,person
+22,csqa-fad197409a977126c9587eccd240ceea,validation,609,human
+23,csqa-3df1b88da6a90c9526be2c8a6cc736dc,validation,688,dog
+24,csqa-dc55d473c22b04877b11d584f9548194,validation,38,water
+25,csqa-eae0e03773365064ce915603c7addc91,validation,790,people
+26,csqa-94f34cc1e6aa9eefe06563cce8225658,validation,690,fiddling
+27,csqa-9221962ed3a6094e5c8f33785ce048cd,validation,751,jellyfish
+28,csqa-0519b0b0869681c2884f53dbfa43e538,validation,492,arise
+29,csqa-b9e04a53c0ee7325b901de4d12d56884,validation,429,musical instrument
+30,csqa-ffd89796a9b09bef56c5803f188764c6,validation,268,child
+31,csqa-d0bda97a087904320216e4d0b8a08a8d,validation,948,giving assistance
+32,csqa-07fd8b0aed06406fedb137d11b07a890,validation,576,percussion instrument
+33,csqa-fb54a118d46b2776e435d411ae3dd9c8,validation,868,go somewhere
+34,csqa-558cb0bc25387ce38d71f64ef6f1fa57,validation,313,people
+35,csqa-bd773d64f4e22db2358c6e00cbdf2d83,validation,883,dust
+36,csqa-f60641f550d5ee44ac1bedcaf6ad6357,validation,1190,having food
+37,csqa-dd4a811d18549f1ae1954cf938b28536,validation,594,rocks
+38,csqa-b1274d6f5969dea4d46f43fbdc28fd97,validation,839,newspaper
+39,csqa-2521b3fe6bfd6aeb91f9107dc7c4fbee,validation,1202,animal
+40,csqa-f87f40db71a56b5beda3194550202dc9_1,validation,1056,ballpoint pen
+41,csqa-eb4b2cd0f2a69686e5a82250c5806b84,validation,947,waiting for
+42,csqa-cd639cf3ff82f825ace7dd2b087562bd,validation,20,wood
+43,csqa-aead08289ca9abfcd169f935ea228ee5,validation,349,child
+44,csqa-768fb09deab56046e1565b6a2556ad5c,validation,19,glue stick
+45,csqa-eb6807290df71b040e2c7bcc5d11fdea,validation,977,excitement
+46,csqa-72baf6ca5c4daa01c2cc7fda22183db8,validation,522,battle
+47,csqa-e4976ee741cf4b28b8a42780ffb15774,validation,857,people
+48,csqa-b5345f15d5b451562ab9e0851e7f394f,validation,511,smile
+49,csqa-8b2af2d865b7dc500427786c846eacaf,validation,1126,motion
+50,csqa-2ed66cfd206723a006b37599b516ad6e,validation,137,obstructing justice
+51,csqa-beef0aa2058297904bb4acc1dc340c85,validation,218,having food
+52,csqa-15556e26feaa5a8a29c9f30896e535d4,validation,964,ball
+53,csqa-236691d38665d7bcdd0c9b9834252a51,validation,482,information
+54,csqa-32be8cbc1b5a967310bcab8b80563481,validation,1119,everyone
+55,csqa-be737cd4db844574ef594442ce6c9453,validation,1050,sheep
+56,csqa-54ecb521df1d0f5b130a393c42b4126d,validation,238,ferret
+57,csqa-8b94b61b604ec0d7508804033eec6d23,validation,803,getting in shape
+58,csqa-095c5bc5fbaf12b384e9f7df47fdec16,validation,359,plane ticket
+59,csqa-4858669d0193e5d9384dc37d4bb5c00c,validation,299,game
+60,csqa-2ca05683157a3cd89d82016f13e560ec,validation,1197,place to eat
+61,csqa-fff554fffa1a0adc64b8d1e21d55534b,validation,170,form
+62,csqa-cab9eea2a91b1bd5c0a01b11f594f154,validation,388,japanese restaurant
+63,csqa-732183ead4206e51ed4df18b9c9f14fe,validation,896,winter
+64,csqa-56d0fc282a144565f2c852415c6fa92c,validation,917,judging
+65,csqa-d910859b9d1acae40456dbeaa8334bc0,validation,367,playing football
+66,csqa-6b0bf501aa68b06ddc5ad72ac5ff68fc,validation,220,mouse
+67,csqa-60b909ad1d7956218a5d99954fdebecd,validation,850,spiders
+68,csqa-69425fb4cd2dc034e9ff223d2d5676ec,validation,955,fan
+69,csqa-e40fd2c17fe2cde4bd4af540d35fd518,validation,1034,condo
+70,csqa-88501d528c855e2b533b3fea2f86183d,validation,496,bus stop
+71,csqa-cc46d936bf69d69a3863b0cb85d75c17,validation,66,regret
+72,csqa-60e8f1a86d4063895f340cd1e3c55f50,validation,209,learning
+73,csqa-6c515b068b4d3aa88a5382224d9b866d,validation,587,violin
+74,csqa-d1ad9b79f54205b6b9ac19a27f9c2be5,validation,476,landing
+75,csqa-60e92cd2f35c345872d1a898e1718d55,validation,80,feet
+76,csqa-63f7ad481a63fc8c6dffe00519d4a167,validation,455,reading newspaper
+77,csqa-7c45033e9fd9f1a759923971b14390ed,validation,742,most people
+78,csqa-f20d40bc4af588223e880e0bb58b27b8,validation,194,cars
+79,csqa-07f108d5321a66f460685f5c7499ecb2,validation,705,auditorium
+80,csqa-cc917ca0e03c91a5141920f5a902a36c,validation,439,christmas
+81,csqa-6acd88b9b5dd15e23bbcc3fd679100a8,validation,559,division
+82,csqa-d725f1c2e150a3221de31612123f3f46,validation,1132,going to market
+83,csqa-fde48d43e27cefed6ed9c52514e0bb6d,validation,891,having bath
+84,csqa-94770e75c4e2000e717b4218ddff19e8,validation,262,forest
+85,csqa-570be8c1edb8c638603dc5c8cae421cc,validation,1207,birds
+86,csqa-2c0030cc14a27be2401dcfdaa501f0fc,validation,110,relaxing
+87,csqa-b23edb651e623e5d1e03e8ed3937e8fc,validation,1044,tiger
+88,csqa-36f1ceeecde7abf99dab635239e12442,validation,617,hair
+89,csqa-c872c08a95dd28a16479b76f240a4ad5,validation,1159,driving car
+90,csqa-6d1d483745bc0aae0f4dd04e851ceffb,validation,229,table
+91,csqa-6e433471d0e2590b8c73ceef275022b1,validation,44,buying beer
+92,csqa-34ec6393db5a01f689c11fac153e31c1,validation,739,plants
+93,csqa-c2c2a387fd9a6a26cff636008de21f71,validation,374,beer
+94,csqa-87505da761eaa5c3c4703d02a12d46bc,validation,734,manchester
+95,csqa-b4cde6a56fb19afc84876ebf2fb9e71a,validation,358,toy soldier
+96,csqa-5074bcaf0f700c9f3c8c563067af156a,validation,1218,music
+97,csqa-7f25dbab26165b3c8800c2733ca759d6,validation,390,fox
+98,csqa-abb090bbc572be1016bcd5f261f28e76,validation,401,living
+99,csqa-84a761f516efce04ab27d7ca8dd25255,validation,1151,traveling
+100,csqa-dfa23d3422b7294843447b6950d2b476,validation,1210,person
+101,csqa-4a4f6408fae400ce0beb5bea0f9913e9,validation,1177,drug
+102,csqa-e5ebbe0ea4097bb197ac525b49108362,validation,942,ink
+103,csqa-26ce83b8e9a263079aa8cdbd5258d667,validation,158,reply
+104,csqa-cce1b59f7c4f540a84a1a7d6d88548c4,validation,671,eating hamburger
+105,csqa-2f8b35d352097cc9277599be49fab0b3,validation,519,gong
+106,csqa-49b4c9e1bd7946a819e173ce8fa4c7c9,validation,55,noise
+107,csqa-4ccd43cdff044bc4c644dadff1ff1e0b,validation,1074,surprising
+108,csqa-99098375c7b651d524eebac72e358238,validation,144,computer
+109,csqa-a7f423c1636ba9e36d18e381928c5dcc,validation,404,play
+110,csqa-6be05d227f4f6fe727218fc8be9df340,validation,965,cleaning
+111,csqa-c432b860fcd7297751ff5254ec4a7956,validation,499,furniture
+112,csqa-3a3b5d4a517ef70d25eb558f1a622937,validation,469,bald eagle
+113,csqa-2b9b625c788584b8d41f1a74d740e126,validation,976,guard
+114,csqa-a5e76dd088aab4f89e2fe93f6de6e46d,validation,133,grooming
+115,csqa-b3dc6d6a5e2f9d7da8eb72816c80b3f8_1,validation,910,projectile ball
+116,csqa-b7091d2bfcea421d787ce9e7982f104a,validation,424,run
+117,csqa-c96a86957a9ab1d8ca0aeeb7f040d87a_1,validation,560,dictionary
+118,csqa-684dbde19719e8224113433981d6e01e,validation,801,capital
+119,csqa-1a4e83b433620cb2d7d806882f8d57e4,validation,428,mental illness
+120,csqa-0bbb82c1dc4bfd3b0e0c409a0afd248b,validation,886,people
+121,csqa-866ea9c668c0b42df19fa20865e31f77,validation,488,food can
+122,csqa-3884d82524f2337ce53ce64776293cf7,validation,1187,competing
+123,csqa-07ea8ff6ee916f2bf9aceab1e19ff99a,validation,623,celebrating
+124,csqa-70af2b5df22ec96901350dfa3c9ee74f,validation,380,meeting friend
+125,csqa-91629c6f9e4af3e6acf385eb23fd8068,validation,305,letter
+126,csqa-3ceae7a18073050bd2c0448abef1f393,validation,951,working
+127,csqa-ec5a336080e37fbe95d72ad5f9c65ba7,validation,198,mental illness
+128,csqa-ac1abecdbbd7bcde6592ca645c2ecb1e,validation,933,shade
+129,csqa-2f0931adc3d0d422d9ab6264395e89d8,validation,130,playing baseball
+130,csqa-c1c73ef0ff662a76cd42c3500240974a,validation,749,ottoman
+131,csqa-ddd8c62ec94b4f94eeefdd05b9208a71,validation,369,lizard
+132,csqa-3ebc5ddd2e97fe37fcb52aa2a9e2e1a7,validation,295,person
+133,csqa-d21777d771dc6fd08e769d378651817e,validation,1138,key
+134,csqa-30d0c2006613eec41ae814d76c17a798,validation,1021,sideboard
+135,csqa-064c3074a682893d49c3c5b4f1e89984,validation,1030,president
+136,csqa-ab8bf60f76bc6119459271140ccae781,validation,914,squash court
+137,csqa-48205cc84aab5e455b22e17c3cc7277d,validation,407,adult
+138,csqa-7ec11eeca4221795c117943ca2639e86,validation,123,anemone
+139,csqa-e63a210053cf7f961ca0b5a7e6eb355d,validation,526,bell
+140,csqa-2af70107e04e61e3c7884bc743901c02,validation,783,buying products
+141,csqa-0e6a005eec5e6746f3facf4d608bfd8b,validation,532,story
+142,csqa-2adbb4fc0d5249dc411dda433f378591,validation,934,cleaning house
+143,csqa-b93532cae23e505628dd88568da3337e,validation,353,dishes
+144,csqa-95acebea992a26c3a7c3bfb45845fa83,validation,373,reception
+145,csqa-313d033c33ec475e04e628f87c5686bd,validation,484,potato
+146,csqa-7192c9f5c513aac9042bad595ff5af9f,validation,1096,have fun
+147,csqa-3b8be90fdd8c67571d8d692eaa6dd87b,validation,842,bucket
+148,csqa-ad37795fd9e3a65553683ff305b5113d,validation,509,shore
+149,csqa-5758a0fb686071e95d95b1cfad5299a0,validation,1175,person
+150,csqa-6915dfdefe3b1cd5fd8886c8bb84929a,validation,969,standing in queue
+151,csqa-950af0b765c298960ce3dada66df8db1,validation,56,freeway
+152,csqa-1d44fb5f4b7f1e23ff6c1c083db81ba1,validation,292,people
+153,csqa-31487ab8b1e8f12e252590cc58bd19c2,validation,1054,soap
+154,csqa-316a8dee8a4dde7d95cf503a715104be,validation,681,chest
+155,csqa-8058c566a4f488033d00e6520b17caea,validation,1167,happy
+156,csqa-3665b329f93f7c84edeabe394140f8d2,validation,936,comets
+157,csqa-ffc3461d437a1c6c22d1c4f6439ebd9c,validation,792,child
+158,csqa-4396cb65629672723c7b184424e139bb,validation,703,running
+159,csqa-5d4233146435ab0ca211e8ac9bfce76f,validation,1049,condoms
+160,csqa-fce1c5d069758aea57a787fc98dcf7a9,validation,541,fruit
+161,csqa-684204df916cc58d47293960f9c6ed9f,validation,1148,applying for job
+162,csqa-de0386024f32cdf277a785a851b97544,validation,591,ficus
+163,csqa-9e7805871c8a276300a89fe910a90949,validation,982,bad
+164,csqa-5b8d76889510384b38b72945e8d28f53,validation,345,run
+165,csqa-e75e0c11e2d5a7b634455a1b4b76856c,validation,597,getting in shape
+166,csqa-1875f70cf736c68c7a9df3ef870224a1,validation,256,cashing in
+167,csqa-a7f54ee1866d5db34eacf40efa53c93e,validation,860,small dog
+168,csqa-77ddc9134bb27f9962aa2ed5ec5a5ef9,validation,1154,fun
+169,csqa-9b631734e72a0e559da153492c1e7894,validation,657,hearing testimony
+170,csqa-2ef2ae21a2d3a9ecbd5c45ff378d10e3,validation,311,danger
+171,csqa-a018d65a74b9e77d81014fd8f6d78f77,validation,173,scale
+172,csqa-2067720531fc03c017af941cec2f6f40,validation,626,planet
+173,csqa-c2a8c6814ed3e207771cfc23b3b42cf1,validation,1019,saltshaker
+174,csqa-5b8a3081c3235d62bc77e2d15f3ad454,validation,918,town
+175,csqa-5bba03b425f5abc6e017f194cf074b06,validation,845,courtyard
+176,csqa-0f54a1ee30a0034a3d2db1bfdef9ca85,validation,813,elevation
+177,csqa-4f23829b96b38b5633ecc3325281726d,validation,1026,plain
+178,csqa-1bc986f8aea88d6927d8a45367855a94,validation,45,applying for job
+179,csqa-1a8b3c2a46efabcbd506f9cf70886ed0,validation,88,monkey
+180,csqa-71cbfeb995b06b21e890c91040722252,validation,761,competing
+181,csqa-4319eaa36d256a92b72445c0392f9c94,validation,63,snake
+182,csqa-e34a0d1331c6bd4574ffe308e3fbd389,validation,298,person
+183,csqa-7c62637437ad7515452886074010a438,validation,855,kill
+184,csqa-9d625e948e9c3777e7cc54ed8ffea135,validation,188,sloth
+185,csqa-0bf4d64ad0eee7224acb3a4eb85accb2,validation,352,ice
+186,csqa-31bd05ba62a16ee35217224b98c6baea,validation,806,stopping being married to
+187,csqa-cc8324b73ed9625e723ef041dfc77a37,validation,800,losing weight
+188,csqa-0fba83d3997f048adcc31937221af77e,validation,1066,wood
+189,csqa-2f97a77d155cb99092e8a7c055737b03_1,validation,564,fast food restaurant
+190,csqa-9808782b2e2e1bfbfa27c41e605bfffe,validation,498,lemur
+191,csqa-96cb628fb7ed2f53245598f707ed2b80,validation,600,paint
+192,csqa-65435b996ce9d1685bebb74b49c1ba7f,validation,27,reading
+193,csqa-7fe53bf68ec57a52a508611acf5b279e,validation,633,baby
+194,csqa-7f7a6f2b3087bf37dadbe8aa8d358047,validation,828,eating lunch
+195,csqa-400fb2e196e71abb70e5b3f9aab4b9ee,validation,90,get drunk
+196,csqa-86e2aabfb9d401567f04d87a648ff776,validation,386,cat
+197,csqa-67beae081a9b5ef56988f205f80cf129,validation,887,answering questions
+198,csqa-ec8797b12e3c6666ebe70b2a7680b66f,validation,528,fishing
+199,csqa-879239b8a788f3c9e3dfdd0862f3d7c5,validation,302,bum

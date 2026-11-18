@@ -1,0 +1,11 @@
+position,item_id,source_split,source_index,subject
+0,mmlu-test-04027,test,4027,high_school_macroeconomics
+1,mmlu-test-01145,test,1145,college_mathematics
+2,mmlu-test-12915,test,12915,professional_psychology
+3,mmlu-test-00874,test,874,college_biology
+4,mmlu-test-02019,test,2019,electrical_engineering
+5,mmlu-test-01200,test,1200,college_medicine
+6,mmlu-test-09939,test,9939,philosophy
+7,mmlu-test-02285,test,2285,elementary_mathematics
+8,mmlu-test-06725,test,6725,logical_fallacies
+9,mmlu-test-04480,test,4480,high_school_mathematics

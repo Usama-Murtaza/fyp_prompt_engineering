@@ -1,0 +1,4 @@
+position,item_id,source_split,source_index,subject
+0,csqa-59a266f8f53e5d0aee4ed7c8804533f2,train,4452,people
+1,csqa-430df6756f3ae0e9d4b73e3f42ed0533,train,5136,dentist office
+2,csqa-6d46032e77fb1690c252ea8e44c3fea3,train,2374,material

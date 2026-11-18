@@ -1,0 +1,11 @@
+position,item_id,source_split,source_index,subject
+0,csqa-6a253e076cd2af00e17d9950d70daf47,validation,1219,beam
+1,csqa-faa0aa438b94c19be8ff52ee80d9e298,validation,222,car
+2,csqa-3f6157968fcf50d257ec3d8c729b7443,validation,637,committing murder
+3,csqa-114d310d1198abffaf8b88dab5a55aa7,validation,271,express information
+4,csqa-f7a6d0d816d14210f3af5dabe21bf804,validation,1022,windshield
+5,csqa-a2977fd575faba162d04a490dabd1b9b,validation,1112,dead
+6,csqa-3ed6391c539e6daa5b5fdb1b6d5d8ace,validation,1009,person
+7,csqa-230cc491829307e8edb5423c8d09f945,validation,877,everyone
+8,csqa-8c12e5864463cfcd03f4d0ab67949d01,validation,463,ambition
+9,csqa-435a728f45d32faa4b3c4553c966fd6b,validation,51,getting drunk
