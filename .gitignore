@@ -1,0 +1,12 @@
+# Virtual environment (rebuilt from requirements-lock.txt, never committed)
+.venv/
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+# Downloaded benchmark files (re-downloadable at a pinned revision)
+data/raw/
+# Editor and OS clutter
+.vscode/
+.ipynb_checkpoints/
+Thumbs.db
