@@ -1,0 +1,28 @@
+{
+  "checked_at_utc": "2026-11-18T19:21:17+00:00",
+  "python_version": "3.12.7",
+  "python_executable": "C:\\Users\\Omen\\Claude\\Projects\\applied research methods\\fyp_prompt_engineering\\.venv\\Scripts\\python.exe",
+  "inside_virtual_env": true,
+  "os": "Windows-10-10.0.19045-SP0",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "datasets": "5.2.0",
+    "requests": "2.34.2",
+    "PyYAML": "6.0.3",
+    "pytest": "9.2.0"
+  },
+  "gpu": "NVIDIA GeForce GTX 1060, 581.57, 6144 MiB, 807 MiB",
+  "ollama_version": "0.40.16",
+  "models": {
+    "llama3.2:3b-instruct-q4_K_M": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "llama3.1:8b-instruct-q4_K_M": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e"
+  },
+  "problems": [],
+  "status": "PASS"
+}
