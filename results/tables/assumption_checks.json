@@ -1,0 +1,15 @@
+{
+  "shapiro_W": 0.9550498976812933,
+  "shapiro_p": 0.0010889724117775282,
+  "levene_brown_forsythe_W": 0.7982421381077043,
+  "levene_p": 0.6413848534431288,
+  "normality_ok": false,
+  "equal_variance_ok": true,
+  "n_residuals": 108,
+  "best_configuration": {
+    "prompting_strategy": "chain_of_thought",
+    "temperature": 0.0,
+    "model_size": "large",
+    "mean_accuracy": 0.7716666666666667
+  }
+}

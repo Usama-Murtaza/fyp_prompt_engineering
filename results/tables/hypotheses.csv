@@ -1,0 +1,5 @@
+hypothesis,claim,anova_term,p_value,partial_eta_sq,verdict
+H1,Prompting strategy has a significant main effect on accuracy,Strategy (A),2.84215999450678e-11,0.4035012429843872,Supported
+H2,Temperature has no significant main effect on accuracy,Temperature (B),0.339654986974238,0.009703588048620641,Consistent with H2 (no significant effect; absence of an effect is not proven)
+H3,Model scale has a significant main effect on accuracy,Model size (C),2.7420702521681242e-06,0.209547152974566,Supported
+H4,Prompting strategy interacts with model scale (non-directional),A x C,0.016088370515398222,0.08411555729250868,Supported
