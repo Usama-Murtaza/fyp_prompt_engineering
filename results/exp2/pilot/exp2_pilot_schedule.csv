@@ -1,0 +1,9 @@
+order,batch_key,benchmark,replication,replication_seed,treatment_id,prompting_strategy,temperature,model_size,model_tag,num_predict,n_items
+1,mmlu|rep1|fewshot_k5|large,mmlu,1,101,8,fewshot_k5,0.0,large,llama3.1:8b-instruct-q4_K_M,256,10
+2,mmlu|rep1|fewshot_k1|small,mmlu,1,101,3,fewshot_k1,0.0,small,llama3.2:3b-instruct-q4_K_M,256,10
+3,mmlu|rep1|fewshot_k1|large,mmlu,1,101,4,fewshot_k1,0.0,large,llama3.1:8b-instruct-q4_K_M,256,10
+4,mmlu|rep1|fewshot_k5|small,mmlu,1,101,7,fewshot_k5,0.0,small,llama3.2:3b-instruct-q4_K_M,256,10
+5,mmlu|rep1|fewshot_k3|large,mmlu,1,101,6,fewshot_k3,0.0,large,llama3.1:8b-instruct-q4_K_M,256,10
+6,mmlu|rep1|fewshot_k3|small,mmlu,1,101,5,fewshot_k3,0.0,small,llama3.2:3b-instruct-q4_K_M,256,10
+7,mmlu|rep1|fewshot_k0|small,mmlu,1,101,1,fewshot_k0,0.0,small,llama3.2:3b-instruct-q4_K_M,256,10
+8,mmlu|rep1|fewshot_k0|large,mmlu,1,101,2,fewshot_k0,0.0,large,llama3.1:8b-instruct-q4_K_M,256,10

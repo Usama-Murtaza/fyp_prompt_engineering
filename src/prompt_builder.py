@@ -96,8 +96,13 @@ def wrap_llama3(system: str, user: str) -> str:
             "<|start_header_id|>assistant<|end_header_id|>\n\n")
 
 
-def build_prompt(item: dict, strategy: str, replication_seed: int, templates: dict, exemplars=None) -> dict:
-    """Build everything needed for one query. Nothing here depends on temperature or model."""
+def build_prompt(item: dict, strategy: str, replication_seed: int, templates: dict, exemplars=None,
+                 ordered_examples=None) -> dict:
+    """Build everything needed for one query. Nothing here depends on temperature or model.
+
+    ordered_examples (Experiment 2 only): the exact examples to show, already in their final order.
+    When it is None (always, in Experiment 1) the examples come from exemplars_for() as before.
+    """
     if strategy not in STRATEGIES:
         raise ValueError(f"Unknown strategy: {strategy}")
     kind = answer_type(item)
@@ -111,9 +116,12 @@ def build_prompt(item: dict, strategy: str, replication_seed: int, templates: di
     fields = {"task": task, "question": format_question(item, options), "answer_spec": ANSWER_SPEC[kind]}
     example_ids = []
     if strategy == "few_shot":
-        if exemplars is None:
+        if ordered_examples is not None:
+            chosen = list(ordered_examples)
+        elif exemplars is None:
             raise ValueError("few_shot needs exemplars")
-        chosen = exemplars_for(item, exemplars, replication_seed)
+        else:
+            chosen = exemplars_for(item, exemplars, replication_seed)
         example_ids = [e["item_id"] for e in chosen]
         fields["examples"] = EXAMPLES_HEADER + "\n\n" + "\n\n".join(format_example(e, replication_seed) for e in chosen)
 

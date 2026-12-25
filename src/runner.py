@@ -65,10 +65,12 @@ class FakeOllama:
 
 class Runner:
     def __init__(self, client, admin, logger, templates, items: dict, exemplars: dict,
-                 run_id: str, batch_log: Path, out=print):
+                 run_id: str, batch_log: Path, out=print, prompt_fn=build_prompt):
+        """prompt_fn: Experiment 1 uses build_prompt (the default); Experiment 2 passes build_prompt_exp2."""
         self.client, self.admin, self.logger = client, admin, logger
         self.templates, self.items, self.exemplars = templates, items, exemplars
         self.run_id, self.batch_log, self.out = run_id, Path(batch_log), out
+        self.prompt_fn = prompt_fn
 
     def run(self, schedule: list, max_seconds: float = None) -> dict:
         """Run every unfinished query. If max_seconds is given, stop cleanly before the first
@@ -97,8 +99,8 @@ class Runner:
                          "model_size": b["model_size"], "model_tag": tag}
             batch_start, batch_errors, batch_times = time.monotonic(), 0, []
             for item in todo:
-                prompt = build_prompt(item, b["prompting_strategy"], b["replication_seed"],
-                                      self.templates, self.exemplars[b["benchmark"]])
+                prompt = self.prompt_fn(item, b["prompting_strategy"], b["replication_seed"],
+                                        self.templates, self.exemplars[b["benchmark"]])
                 result = self.client.generate(prompt["raw_prompt"], tag, b["temperature"],
                                               b["replication_seed"], b["num_predict"])
                 parsed = parse_and_score(result.response_text, prompt) if result.ok else None

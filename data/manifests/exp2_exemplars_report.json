@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-12-25T15:13:01+00:00",
+  "subjects": 57,
+  "extra_examples": 114,
+  "rule": "the 2 remaining valid dev items per subject (dev has 5; Experiment 1 froze 3); shortfalls drawn with a fixed seed from that subject's unused test items",
+  "topped_up_from_test": {
+    "high_school_biology": [
+      "mmlu-test-02977"
+    ]
+  },
+  "leakage_checks": "PASS",
+  "sha256": "2c270fa6c98cc107798d374da6764a41b10603e91522baf826aa50281f13e0a1"
+}
