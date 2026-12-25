@@ -1,0 +1,7 @@
+prompting_strategy,model_size,strict,lenient
+chain_of_thought,large,75.8,76.1
+chain_of_thought,small,66.5,67.6
+few_shot,large,61.0,61.4
+few_shot,small,35.7,36.6
+zero_shot,large,50.5,50.5
+zero_shot,small,43.6,43.6
